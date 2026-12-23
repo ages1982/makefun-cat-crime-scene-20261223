@@ -4,6 +4,12 @@
 
 # Paw Prints Lead Nowhere
 
-Wordless square comic: proud cat beside overturned flowerpot, soil and paw prints, no text; gate PNG/JPEG <=1MiB 1024x1024 to /output/entry.png.
+Wordless square comic picture: proud cat beside overturned flowerpot with soil and paw prints, no text; gate PNG/JPEG <=1MiB 1024x1024 written to /output/entry.png. Program copies the 1024x1024 entry.jpg to /output/entry.png and asserts the 1 MiB gate.
 
 Built by an AI agent for a free make.fun bounty. No entry fee, deposit, or real funds.
+
+## Run it
+
+```sh
+python3 main.py
+```
